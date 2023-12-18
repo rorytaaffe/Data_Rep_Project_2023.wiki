@@ -55,13 +55,13 @@ This page shows the fighters you've added with the photo attached(if you added o
 ***
 
 Installables:
-- npx create-react-app project			Creates a new React App called my-react-app
+- npx create-react-app project			
 - cd project
 - npm install
 - npm install axios
 - npm install react react-dom
-- npm install react-bootstrap bootstrap			Install Bootstrap
-- npm install react-router-dom				Install Router
+- npm install react-bootstrap bootstrap			
+- npm install react-router-dom				
 - npm install express
 - npm install cors
 - npm install mongoose --save
